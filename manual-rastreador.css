@@ -112,6 +112,12 @@ h1 {
   background: linear-gradient(135deg, var(--blue), var(--blue-deep));
 }
 
+.manual-button:disabled {
+  opacity: 0.75;
+  cursor: default;
+  transform: none;
+}
+
 .manual-button strong {
   display: block;
   font-size: 1.05rem;

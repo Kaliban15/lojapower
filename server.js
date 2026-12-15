@@ -4492,6 +4492,10 @@ function createApp() {
     res.sendFile(path.join(ROOT_DIR, "manual-fone-3-geracao.html"));
   });
 
+  app.get(["/manual-drone-mini-4", "/manual-drone-mini-4/"], (_req, res) => {
+    res.sendFile(path.join(ROOT_DIR, "manual-drone-mini-4.html"));
+  });
+
   app.get(["/smart_mouse", "/smart_mouse/", "/smart-mouse", "/smart-mouse/"], (_req, res) => {
     res.set("Cache-Control", "no-store");
     res.sendFile(path.join(ROOT_DIR, "smart-mouse.html"));
